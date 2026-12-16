@@ -1,6 +1,6 @@
 // Study Buddy service worker: caches the app so it works offline.
 // When you change any file, bump CACHE (v1 -> v2) so phones pick up the update.
-const CACHE = "studybuddy-v1";
+const CACHE = "studybuddy-v2";
 const FILES = ["./", "index.html", "manifest.json", "pdf.min.js", "pdf.worker.min.js",
                "icon-192.png", "icon-512.png", "icon-maskable-512.png"];
 
